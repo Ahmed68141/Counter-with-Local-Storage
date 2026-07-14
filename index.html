@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter with Local Storage</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .main {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 50px 40px;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+            max-width: 420px;
+            width: 90%;
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 500;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+            opacity: 0.9;
+        }
+
+        h1 {
+            font-size: 100px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            transition: color 0.3s ease;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+        }
+
+        .btn {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 16px 32px;
+            font-size: 32px;
+            font-weight: 600;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            min-width: 90px;
+        }
+
+        #plus {
+            background: linear-gradient(135deg, #00b09b, #96c93d);
+            color: white;
+        }
+
+        #plus:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 12px 25px rgba(0, 176, 155, 0.5);
+        }
+
+        #minus {
+            background: linear-gradient(135deg, #f7971e, #ffd200);
+            color: #222;
+        }
+
+        #minus:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 12px 25px rgba(247, 151, 30, 0.5);
+        }
+
+        #reset {
+            background: linear-gradient(135deg, #ff416c, #ff4b2b);
+            color: white;
+            font-size: 20px;
+            padding: 16px 28px;
+        }
+
+        #reset:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 12px 25px rgba(255, 65, 108, 0.5);
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        /* Responsive */
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 80px;
+            }
+            button {
+                font-size: 26px;
+                padding: 14px 26px;
+            }
+            .main {
+                padding: 40px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <h2>Counter with Local Storage</h2>
+        <h1>0</h1>
+        <div class="btn">
+            <button id="plus">+</button>
+            <button id="minus">−</button>
+            <button id="reset">Reset</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
